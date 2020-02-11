@@ -4,6 +4,9 @@
 https://github.com/fedora-infra/supybot-fedora
 supybot-fedora is the plugin for supybot that give zodbot all of the things it needs for the Fedora community.
 
+* `/user/list?search=a*` https://github.com/fedora-infra/supybot-fedora/blob/develop/plugin.py#L192
+* `/json/person_by_username?username=ryanlerch` fasclient.person_by_username()
+
 ## sigul bridge
 https://pagure.io/sigul
 
