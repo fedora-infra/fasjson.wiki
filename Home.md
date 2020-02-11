@@ -6,6 +6,7 @@ supybot-fedora is the plugin for supybot that give zodbot all of the things it n
 
 ## sigul bridge
 https://pagure.io/sigul
+
 Used for: "User name and password for an account on the Fedora account system that can be used to verify group memberships"
 
 ## fedora_meta_fedora_infrastructure
@@ -16,6 +17,7 @@ See fedora_meta_fedora_infrastructure
 
 ## Ambassadors map
 https://fedoraproject.org/membership-map/
+
 Used for: This script is for generating output for ambassadors map like this http://fedoraproject.org/membership-map
 
 ## badges
