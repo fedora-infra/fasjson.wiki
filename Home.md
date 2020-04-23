@@ -61,6 +61,9 @@ uses python-fedora to hit
 /user/list
 /json/person_by_username
 
+## Nuancier
+https://github.com/fedora-infra/nuancier/blob/master/nuancier/__init__.py
+
 ## fedscm-admin 
 
 (https://pagure.io/fedscm-admin/blob/master/f/fedscm_admin/fas.py)
